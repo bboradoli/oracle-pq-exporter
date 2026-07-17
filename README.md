@@ -2,7 +2,7 @@
 
 A fast, parallel **Oracle-to-Parquet exporter** CLI — built to replace SQL\*Plus `spool` for bulk data extraction.
 
-> 한국어 문서는 소스 배포판의 `README.ko.md`를 참고하세요. (Korean documentation is available in `README.ko.md`, shipped in the source distribution.)
+> 한국어 문서는 [README.ko.md](https://github.com/bboradoli/oracle-pq-exporter/blob/main/README.ko.md)를 참고하세요. (Korean documentation)
 
 `oracle-pq-exporter` connects to Oracle using `oracledb` **Thin mode** (no Oracle Client installation
 required), splits a table across worker processes with `ORA_HASH(ROWID, N)`, streams fetch batches
